@@ -4,11 +4,11 @@ This page has a glossary of our wiki below for easy navigation.
 
 # Meeting Minutes (Newest to Oldest): #
 
-[January 31st](https://github.com/MatthewGrande/MealPlanner/wiki/Meeting-Minutes---January-17th)
+[January 31st]
 
 [January 24th]
 
-[January 17th]
+[January 17th](https://github.com/MatthewGrande/MealPlanner/wiki/Meeting-Minutes---January-17th)
 
 
 # Sprint 1 #
